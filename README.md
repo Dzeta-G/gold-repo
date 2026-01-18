@@ -1,14 +1,35 @@
 # 🏆 Gold Repo - Золотой репозиторий компонентов
 
+[![GitHub](https://img.shields.io/badge/GitHub-Dzeta--G%2Fgold--repo-blue)](https://github.com/Dzeta-G/gold-repo)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.2+-blue)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-18+-61dafb)](https://reactjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-13+-000000)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3+-38b2ac)](https://tailwindcss.com/)
+
 Переиспользуемая библиотека компонентов, стилей, паттернов и утилит для быстрой разработки проектов на **React** и **Next.js** с **Tailwind CSS**.
+
+> **Репозиторий:** [github.com/Dzeta-G/gold-repo](https://github.com/Dzeta-G/gold-repo)
+
+## ✨ Особенности
+
+- 🎨 **48+ готовых компонентов** из shadcn/ui и Aceternity UI
+- 🎯 **TypeScript** - полная типизация всех компонентов и хуков
+- 🌙 **Темная тема** - встроенная поддержка dark mode
+- 📦 **Design Tokens** - централизованная система дизайн-токенов
+- 🎭 **Анимации** - плавные анимации на Framer Motion
+- 🪝 **React Hooks** - набор полезных хуков для scroll, transitions, floating UI
+- ⚡ **SSR Ready** - полная совместимость с Next.js Server-Side Rendering
+- 🎪 **KISS принцип** - простота и чистота кода
 
 ## 📋 Содержание
 
-- [Структура](#структура)
-- [Компоненты](#компоненты)
-- [Design Tokens](#design-tokens)
-- [Темная тема](#темная-тема)
-- [Использование](#использование)
+- [Быстрый старт](#-быстрый-старт)
+- [Структура](#-структура)
+- [Компоненты](#-компоненты)
+- [React Hooks](#-react-hooks)
+- [Design Tokens](#-design-tokens)
+- [Темная тема](#-темная-тема)
+- [Документация](#-документация)
 
 ## 🗂️ Структура
 
@@ -70,18 +91,36 @@ gold-repo/
 
 Поддержка темной темы реализована через Tailwind CSS с использованием `dark:` префиксов.
 
+## 🚀 Быстрый старт
+
+### Установка
+
+```bash
+# Клонируйте репозиторий
+git clone https://github.com/Dzeta-G/gold-repo.git
+
+# Установите зависимости
+npm install
+# или
+yarn install
+```
+
+### Использование в проекте
+
+1. Скопируйте нужные компоненты в ваш проект
+2. Убедитесь, что установлены все зависимости из `package.json`
+3. Настройте Tailwind CSS согласно примерам в `config/`
+
+Подробнее: [GETTING-STARTED.md](./docs/GETTING-STARTED.md)
+
 ## 🛠️ Технологии
 
 - **React** 18+ / **Next.js** 13+
-- **TypeScript**
-- **Tailwind CSS** 3+
-- **Framer Motion** (для анимаций)
-
-## 📖 Использование
-
-### Быстрый старт
-
-См. [GETTING-STARTED.md](./docs/GETTING-STARTED.md) для подробной инструкции по началу работы с React или Next.js.
+- **TypeScript** 5.2+
+- **Tailwind CSS** 3.3+
+- **Framer Motion** 10+ (для анимаций)
+- **Radix UI** (для доступных компонентов)
+- **Lucide React** (для иконок)
 
 ### Добавление компонентов
 
@@ -159,16 +198,60 @@ const { theme, toggleTheme } = useTheme();
 - ✅ **Validation Helpers** - Утилиты для валидации типов и значений
 - ✅ **Image Helpers** - Клиентские утилиты для работы с изображениями
 - ✅ **Server Image Utils** - Серверные утилиты для обработки изображений (sharp)
+- ✅ **Floating UI Helpers** - Утилиты для позиционирования элементов
+
+## 🪝 React Hooks
+
+### Scroll Hooks (7 хуков)
+- ✅ **useScrollReveal** - Анимация появления элементов при скролле
+- ✅ **useScrollPin** - Фиксация элементов на определенной позиции
+- ✅ **useScrollParallax** - Эффект параллакса
+- ✅ **useScrollVelocity** - Анимации с Velocity.js
+- ✅ **useScrollGSAP** - Анимации с GSAP
+- ✅ **useScrollController** - Контроллер для управления scroll-анимациями
+- ✅ **useScrollReveal** - Расширенная версия reveal с дополнительными опциями
+
+### Transition Hooks (4 хука)
+- ✅ **usePageTransition** - Плавные переходы между страницами
+- ✅ **usePageView** - Отслеживание просмотров страниц
+- ✅ **usePrefetch** - Предзагрузка ресурсов
+- ✅ **useTransitionRules** - Правила для переходов
+
+### Floating UI Hooks
+- ✅ **useFloatingPosition** - Позиционирование элементов относительно других элементов
+- ✅ **Interactions** - Click, Hover, Focus, Dismiss
+- ✅ **Middleware** - Arrow, Flip, Hide, Offset, Shift
+
+### DevTool Hooks
+- ✅ **useDisableDevtool** - Защита от открытия DevTools
+
+### Theme Hook
+- ✅ **useTheme** - Управление темной/светлой темой
+
+Подробнее: [Scroll Hooks](./utils/hooks/scroll/README.md) | [Transition Hooks](./utils/hooks/transitions/README.md) | [Floating UI](./utils/hooks/floating/README.md)
 
 ## 📝 Планы развития
 
 - [x] Добавить компоненты из shadcn/ui (31 компонент)
 - [x] Добавить компоненты из Aceternity UI (17 компонентов)
+- [x] Добавить систему scroll-анимаций
+- [x] Добавить хуки для transitions и floating UI
 - [ ] Добавить больше блоков (Hero, Features, Testimonials)
 - [ ] Добавить больше паттернов (Gallery, Forms, Navigation)
 - [ ] Добавить сложные компоненты (Calendar, Date Picker, Carousel, Command)
 - [ ] Создать Storybook для документации компонентов
+- [ ] Добавить unit-тесты для компонентов
+
+## 🤝 Вклад в проект
+
+Мы приветствуем вклад в развитие проекта! См. [CONTRIBUTING.md](./CONTRIBUTING.md) для подробной информации.
+
+## 📄 Лицензия
+
+MIT License - см. файл LICENSE для подробностей.
 
 ---
 
 **Примечание:** Этот репозиторий находится в активной разработке. Компоненты добавляются по мере необходимости из реальных проектов.
+
+**Создано с ❤️ командой WEB ARTISANS**
